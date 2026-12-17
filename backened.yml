@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: backened-pod
+  labels:
+    app:  backened
+spec:
+  containers:
+    - name: backened
+      image:  nginx
